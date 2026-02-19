@@ -1,0 +1,6 @@
+@BusinessDashboardAPI_HostAddress = http://localhost:5190
+
+GET {{BusinessDashboardAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
